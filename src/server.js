@@ -13,7 +13,7 @@ if (!fs.existsSync(DB_FILE)) {
 }
 
 app.use(cors({
-   origin:"https://hotel.sumitlodhi0101.workers.dev/"
+   origin:"https://fron-mu.vercel.app/"
 }))
 
 app.listen(env.port, () => console.log(`API running on http://localhost:${env.port}`));
