@@ -13,7 +13,7 @@ if (!fs.existsSync(DB_FILE)) {
 }
 
 app.use(cors({
-   origin:"https://fron.sumitlodhi0101.workers.dev/"
+   origin:"https://hotel.sumitlodhi0101.workers.dev/"
 }))
 
 app.listen(env.port, () => console.log(`API running on http://localhost:${env.port}`));
