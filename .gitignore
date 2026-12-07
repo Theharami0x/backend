@@ -1,0 +1,10 @@
+data/db.json
+uploads/*
+!uploads/.gitkeep
+.env
+node_modules/
+.env.*
+.DS_STORE
+*.log
+dist/
+build/
